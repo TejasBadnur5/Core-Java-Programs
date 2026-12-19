@@ -1,12 +1,29 @@
-package com.tnsif.staticprogram;
+package com.tnsif.superkeyword;
 
-public class Demo {
+public class Demo extends SuperDemo {
+int a=50;
+
+void drink() {
+	System.out.println("coffe");
+	
+}
+void show() {
+	drink();
+	super.drink();
+	
+}
+
+Demo(){
+	super();
+	System.out.println("hello world");
+	
+}
+
 public static void main(String[] args) {
-	Employee e1=new Employee(1,"sushma");
-	Employee e2=new Employee(2,"kushma");
-	Employee e3=new Employee(3,"reshma");
-	e1.display();
-	e2.display();
-	e3.display();
+	Demo d =new Demo();
+	
+	//d.show();
+
+	
 }
 }
